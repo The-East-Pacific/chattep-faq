@@ -1,0 +1,5 @@
+RULES: Be nice, no spam, no NSFW
+ROLES: Go to #get-roles and react to get roles
+EVENTS: Fridays 7pm CT in voice
+REPORT: DM a mod or use /report
+LINKS: Website - https://example.com
