@@ -1,23 +1,23 @@
 # ChatTEP FAQ - generated from the TEP Forum docs
 # Source: forum.theeastpacific.com/c/the-gateway/nation-roleplay-starts-here/467
-# Generated: 2026-12-15 02:31 UTC
+# Generated: 2026-12-15 09:00 UTC
 
 Use these FAQ entries together with their source links to answer
 community questions. If an answer is not covered here, say you do not
 know and link to the forum docs.
 
 ## Documentation Index
-- Q: How do I access the documentation index? - A: Visit the Community Standards or Urth RP Rules page.
-- Q: Where can I find the Forum Guides? - A: Check the Discourse New User Guide.
-- Q: What is the Discourse New User Guide link? - A: https://forum.theeastpacific.com/t/discourse-new-user-guide/16447.
+- Q: How do I access the documentation index? — A: Visit the Community Standards or Urth RP Rules page.
+- Q: Where can I find the Forum Guides? — A: Check the Discourse New User Guide.
+- Q: What is the Discourse New User Guide link? — A: https://forum.theeastpacific.com/t/discourse-new-user-guide/16447.
 Source: https://forum.theeastpacific.com/t/documentation-index/18655
 
 ## How to use: Nation Roleplay Starts Here category
-- Q: What information is available for Nation Roleplay? - A: Details on gameplay, worldbuilding, and government aspects are provided.
+- Q: What information is available for Nation Roleplay? — A: Details on gameplay, worldbuilding, and government aspects are provided.
 
-- Q: Where can I find the forum index? - A: The index is listed for easy navigation.
+- Q: Where can I find the forum index? — A: The index is listed for easy navigation.
 
-- Q: What is the category for this page? - A: It falls under 'development' for roleplay, worldbuilding, and government gameplay.
+- Q: What is the category for this page? — A: It falls under 'development' for roleplay, worldbuilding, and government gameplay.
 Source: https://forum.theeastpacific.com/t/how-to-use-nation-roleplay-starts-here-category/18653
 
 ## TEP Government Docs Index
@@ -41,44 +41,44 @@ Source: https://forum.theeastpacific.com/t/tep-government-docs-index/18659
 Source: https://forum.theeastpacific.com/t/urth-docs-index/18660
 
 ## Valsora Docs Index
-Q: What is Valsora Docs Index? - A: A documentation index for Valsora.
+Q: What is Valsora Docs Index? — A: A documentation index for Valsora.
 Source: https://forum.theeastpacific.com/t/valsora-docs-index/18661
 
 ## Urth Cartography Hub
-- Q: What is Urth Cartography Hub? - A: A website for cartography resources and tools.
-- Q: Is Urth Cartography Hub free? - A: Yes, it offers free resources.
-- Q: What types of cartography tools are available? - A: Includes mapping software, GIS tools, and educational materials.
+- Q: What is Urth Cartography Hub? — A: A website for cartography resources and tools.
+- Q: Is Urth Cartography Hub free? — A: Yes, it offers free resources.
+- Q: What types of cartography tools are available? — A: Includes mapping software, GIS tools, and educational materials.
 Source: https://forum.theeastpacific.com/t/urth-cartography-hub/19830
 
 ## UrthWiki
-- Q: What is TepWiki? - A: TepWiki is a wiki focused on the East Pacific region.
-- Q: When was TepWiki created? - A: TepWiki was created on 18 January 2025.
-- Q: Can I find more information on TepWiki? - A: Yes, you can find more information on their main page at https://tep.wiki/wiki/Main_Page.
+- Q: What is TepWiki? — A: TepWiki is a wiki focused on the East Pacific region.
+- Q: When was TepWiki created? — A: TepWiki was created on 18 January 2025.
+- Q: Can I find more information on TepWiki? — A: Yes, you can find more information on their main page at https://tep.wiki/wiki/Main_Page.
 Source: https://forum.theeastpacific.com/t/urthwiki/19829
 
 ## Urth Discord
-- Q: What is the Discord server for TEP Urth RP? - A: The server is called Urth Discord.
-- Q: How to join the Urth Discord server? - A: Use the invitation link provided (https://discord.com/invite/EpV9BGu).
-- Q: What can I expect in the Urth Discord community? - A: You'll have free voice and text chat with 293 members.
+- Q: What is the Discord server for TEP Urth RP? — A: The server is called Urth Discord.
+- Q: How to join the Urth Discord server? — A: Use the invitation link provided (https://discord.com/invite/EpV9BGu).
+- Q: What can I expect in the Urth Discord community? — A: You'll have free voice and text chat with 293 members.
 Source: https://forum.theeastpacific.com/t/urth-discord/19828
 
 ## ValsoraWiki
-- Q: What is ValsoraWiki? - A: ValsoraWiki is a wiki maintained by The Cartography Council.
-- Q: How can I contact The Cartography Council? - A: Contact them on-site or off-site for help and enquiries.
+- Q: What is ValsoraWiki? — A: ValsoraWiki is a wiki maintained by The Cartography Council.
+- Q: How can I contact The Cartography Council? — A: Contact them on-site or off-site for help and enquiries.
 Source: https://forum.theeastpacific.com/t/valsorawiki/19827
 
 ## Valsora - Official Map of the RMB Dispatch
-- Q: What is the official map of the RMB Dispatch for Valsora? - A: Official map provided by NationStates.net.
+- Q: What is the official map of the RMB Dispatch for Valsora? — A: Official map provided by NationStates.net.
 
-- Q: Where can I find the map? - A: Available at https://www.nationstates.net/page=dispatch/id=1861129.
+- Q: Where can I find the map? — A: Available at https://www.nationstates.net/page=dispatch/id=1861129.
 Source: https://forum.theeastpacific.com/t/valsora-official-map-of-the-rmb-dispatch/19826
 
 ## Valsora Discord
-- Q: What is Valsora Discord? - A: Valsora Discord is a group chat platform for fun, games, and community building.
+- Q: What is Valsora Discord? — A: Valsora Discord is a group chat platform for fun, games, and community building.
 
-- Q: How can I join Valsora Discord? - A: Use the provided invite link to join the group chat.
+- Q: How can I join Valsora Discord? — A: Use the provided invite link to join the group chat.
 
-- Q: What makes Valsora Discord unique? - A: Customizable space for talking, playing, and hanging out.
+- Q: What makes Valsora Discord unique? — A: Customizable space for talking, playing, and hanging out.
 Source: https://forum.theeastpacific.com/t/valsora-discord/19825
 
 ## Worldbuilding Docs/Sheets
