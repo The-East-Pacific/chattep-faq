@@ -1,6 +1,6 @@
 # ChatTEP FAQ - generated from the TEP Forum docs
 # Source: forum.theeastpacific.com/c/the-gateway/nation-roleplay-starts-here/467
-# Generated: 2026-12-15 09:00 UTC
+# Generated: 2026-12-16 09:00 UTC
 
 Use these FAQ entries together with their source links to answer
 community questions. If an answer is not covered here, say you do not
