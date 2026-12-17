@@ -1,12 +1,12 @@
 # ChatTEP FAQ - generated from TEP community sources
-# Areas: TEP Docs, Urth, Valsora, The East Pacific
-# Generated: 2026-12-17 06:05 UTC
+# Areas: TEP Guides, Urth, Valsora, The East Pacific
+# Generated: 2026-12-17 07:04 UTC
 
 Use these FAQ entries together with their source links to answer
 community questions. If an answer is not covered here, say you do not
-know and link to the relevant documentation or forum source.
+know and link to the relevant guide or forum source.
 
-# TEP Docs
+# TEP Guides
 
 ## Documentation Index
 - Q: How do I access the documentation index? — A: Visit the Community Standards or Urth RP Rules page.
@@ -349,13 +349,22 @@ A: REWARD is The East Pacific's World Assembly Development Program, focused on s
 A: A Delegates is the elected leader of a region within REWARD, chosen through a democratic process.
 
 **Q: What is an Endorsement?**
-A: An Endorsement is a mechanism to grant nations more influence within REWARD, vital for regional security and voting power.
+A: An Endorsement is a mechanism to grant nations more influence within REWARD, vital for regional security and the Delegate's position.
 
 **Q: How do I participate in REWARD?**
-A: Join the World Assembly (https://www.nationstates.net/page=un) and endorse the desired nations.
+A: Join the World Assembly (https://www.nationstates.net/page=un) and endorse the nations you wish to support.
 
-**Q: What are the benefits of participating?**
-A: Access to honorary titles, badges, and regional forum visibility. Endorsements strengthen regional security and voting power.
+**Q: What's the benefit of endorsing a nation?**
+A: Endorsements strengthen The East Pacific's position in the World Assembly and contribute to regional security by deterring external threats.
+
+**Q: How do I endorse a nation?**
+A: Be a WA member, scroll to the bottom of another nation's page, click the endorse button.
+
+**Q: What's in it for me?**
+A: Access to honorary titles, badges, and increased influence within REWARD and the region.
+
+**Q: Where can I find more information?**
+A: See the REWARD Homepage and NationStates dispatches for additional details.
 Source: https://www.nationstates.net/page=dispatch/id=2598697
 
 ## REWARD - Hussars
