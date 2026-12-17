@@ -1,10 +1,12 @@
-# ChatTEP FAQ - generated from the TEP Forum docs
-# Source: forum.theeastpacific.com/c/the-gateway/nation-roleplay-starts-here/467
-# Generated: 2026-12-16 09:00 UTC
+# ChatTEP FAQ - generated from TEP community sources
+# Areas: TEP Docs, Urth, Valsora, The East Pacific
+# Generated: 2026-12-17 05:42 UTC
 
 Use these FAQ entries together with their source links to answer
 community questions. If an answer is not covered here, say you do not
-know and link to the forum docs.
+know and link to the relevant documentation or forum source.
+
+# TEP Docs
 
 ## Documentation Index
 - Q: How do I access the documentation index? — A: Visit the Community Standards or Urth RP Rules page.
@@ -19,6 +21,14 @@ Source: https://forum.theeastpacific.com/t/documentation-index/18655
 
 - Q: What is the category for this page? — A: It falls under 'development' for roleplay, worldbuilding, and government gameplay.
 Source: https://forum.theeastpacific.com/t/how-to-use-nation-roleplay-starts-here-category/18653
+
+## Urth Docs Index
+- Q: What are the rules for the One Stop Roleplay Rules Shop? - A: Follow One Stop Roleplay Rules Shop guidelines. - Q: Where can I find map documentation? - A: Visit urthmaps.com/docs. - Q: How can I download maps? - A: Use urthmaps.com/downloads. - Q: What nation registration guide is available? - A: Nation Registration Guide (https://forum.theeastpacific.com/t/nation-registration-guide/16230).
+Source: https://forum.theeastpacific.com/t/urth-docs-index/18660
+
+## Valsora Docs Index
+Q: What is Valsora Docs Index? — A: A documentation index for Valsora.
+Source: https://forum.theeastpacific.com/t/valsora-docs-index/18661
 
 ## TEP Government Docs Index
 - Citizenship Application Thread: Focuses on key links, not just records of votes.
@@ -35,14 +45,6 @@ Source: https://forum.theeastpacific.com/t/how-to-use-nation-roleplay-starts-her
 - Security Council: Standing orders of the Praesidium.
 - Memorandum of the Viziers: Resolutions and proscribed entities.
 Source: https://forum.theeastpacific.com/t/tep-government-docs-index/18659
-
-## Urth Docs Index
-- Q: What are the rules for the One Stop Roleplay Rules Shop? - A: Follow One Stop Roleplay Rules Shop guidelines. - Q: Where can I find map documentation? - A: Visit urthmaps.com/docs. - Q: How can I download maps? - A: Use urthmaps.com/downloads. - Q: What nation registration guide is available? - A: Nation Registration Guide (https://forum.theeastpacific.com/t/nation-registration-guide/16230).
-Source: https://forum.theeastpacific.com/t/urth-docs-index/18660
-
-## Valsora Docs Index
-Q: What is Valsora Docs Index? — A: A documentation index for Valsora.
-Source: https://forum.theeastpacific.com/t/valsora-docs-index/18661
 
 ## Urth Cartography Hub
 - Q: What is Urth Cartography Hub? — A: A website for cartography resources and tools.
@@ -88,3 +90,274 @@ Source: https://forum.theeastpacific.com/t/valsora-discord/19825
 - Q: Where can I find facts, math, and stats related to Urth? - A: Google Sheets link provided
 - Q: Where can I find the Economy and Nation Building templates? - A: Google Sheets links provided
 Source: https://forum.theeastpacific.com/t/worldbuilding-docs-sheets/18663
+
+# Urth
+
+## New Roleplayer Guide
+- Q: What is Urth RP? - A: Urth Roleplay is a collaborative, modern roleplay environment on the Earth-like planet Urth, with over two decades of history.
+- Q: How do I get started in Urth RP? - A: Create Discord accounts, join the server, and follow the Server Guide for verification and account creation.
+- Q: Where can I find the wiki for Urth RP? - A: The wiki is available at https://tep.wiki/.
+- Q: What are the key categories on the Urth RP forum? - A: Nation Crests, Nations, and Events are highlighted by turquoise sidebars, with Nation Crests being the most important category for new users.
+Source: https://forum.theeastpacific.com/t/new-roleplayer-guide/18713
+
+## One Stop Roleplay Rules Shop
+- Q: What are the key rules for Urth Roleplay?
+  - A: Respect fellow players, no insulting or harassment, consent required for international actions, and PG-13 rating adherence.
+
+- Q: How do I join the Urth Roleplay community?
+  - A: By agreeing to these rules upon joining, which are periodically reviewed and updated.
+
+- Q: What should I avoid in roleplay?
+  - A: Powerplaying, godmodding, and metagaming are strictly prohibited.
+
+- Q: Who enforces the rules in Urth RP?
+  - A: Roleplay Moderators, Cartographers, Discord Staff, and Administrators work together to maintain balance and fairness.
+
+- Q: What are the content restrictions?
+  - A: Violent content must be PG-13 compliant; sexual content should hint at without explicit description.
+
+- Q: How do I report an issue in Urth RP?
+  - A: Contact the Administrative Team, Roleplay Team, or Discord Staff for guidance and resolution.
+Source: https://forum.theeastpacific.com/t/one-stop-roleplay-rules-shop/16228
+
+## Map Changes
+Q: What are the instructions for changing map changes?
+A: Apply only to expansion claims for existing nations. Follow the guide at https://forum.theeastpacific.com/t/nation-registration-guide/16230.
+
+Q: What changes are not required a vote for?
+A: Label changes, minor corrections, yearly stat changes, and partial acceptance/rejection based on map space.
+
+Q: What happens if a request doesn't require a vote?
+A: It's added to the to-do list for the next map update but won't receive a reply.
+Source: https://forum.theeastpacific.com/t/map-changes/16229
+
+## Nation Registration Guide
+Q: What is the maximum size for a new nation claim in Urth?
+A: 1,000,000 km² (157,000 pixels), equivalent to ~2.45 mi² per pixel.
+Q: How can I determine if my proposed nation size is feasible?
+A: Use the provided converter (https://urthmaps.com/docs) and consult cartographers for methodology.
+Q: How will borders be defined in Urth?
+A: Often by topography like mountains and rivers, impacting history.
+Q: What climate classifications are available for Urth?
+A: Köppen climate classification (https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification) based on color-coded maps (https://urthmaps.com/maps/export/climate.png).
+Q: Should I consider neighbors when claiming an area?
+A: Yes, familiarize yourself with existing claimants and their histories to avoid conflicts.
+Q: What rules should I follow when claiming a nation?
+A: Adhere to roleplay rules, avoid copyrighted material, and ensure your claim doesn't hinder others' access to resources or coastline.
+Q: How do I create a new nation claim?
+A: Post a thread in the Nation Creation Starts Here category using the provided template, carefully reading the explanation and example claim.
+Q: Where can I find more information about the map's history?
+A: A dedicated page on the website is planned, but for now
+Source: https://forum.theeastpacific.com/t/nation-registration-guide/16230
+
+## Expansion Claims Guide
+### FAQ: Expansion Claims Guide
+
+- Q: What are expansion claims?
+  - A: Reservations for nations to expand into existing areas on the map.
+
+- Q: How do I claim an area?
+  - A: Use the provided template in Nation Creation Starts Here, creating a topic with details like Area for a reservation, Type of expansion, etc.
+
+- Q: What factors influence expansion expectations?
+  - A: Consider the historical context, potential rivals, and strategic goals. Avoid solely increasing stats.
+
+- Q: What should I expect from the nation registrar?
+  - A: Open-ended discussion and roleplay effort. Larger territories may lead to more frequent check-ins.
+
+- Q: What's the procedure for claiming?
+  - Q: Step 1 - Claim Request: Create a topic with fields for Area, Expansion Type, etc., following the provided template.
+
+- Q: Why shouldn't I simply increase stats?
+  - A: Attempts to boost stats can negatively impact future requests and are generally discouraged.
+Source: https://forum.theeastpacific.com/t/expansion-claims-guide/18670
+
+# Valsora
+
+## Valsora - Official Map of the RMB
+- Q: What is the expected activity level for a Valsoran member? - A: Minimum monthly activity through roleplays, editing, or creating ValsoraWikis. Talking on the RMB or Discord alone is insufficient.
+
+- Q: What are the requirements for joining Valsora? - A: English proficiency is recommended for minimal communication issues. NS accounts can be separate from Valsoran identities.
+
+- Q: Do I need paint.net to join Valsora? - A: Most resources are created using paint.net. Familiarity with the program is beneficial for map creation and claim accuracy.
+
+- Q: What should I do if I don't like my NationStates name? - A: Your NS account identity can be separate from your Valsoran identity. Choose a distinct appearance.
+
+- Q: What are the prerequisites for joining? - A: Conversational English proficiency is recommended for minimal miscommunication. Joining the RMB Cafeteria Discord is also advised.
+
+- Q: What now should I do if I want to join? - A: Prepare your concept before submitting your claim. Familiarity with paint.net is beneficial.
+
+- Q: What is the expected roleplay involvement? - A: Roleplays, editing ValsoraWikis, and other engagement activities are expected. Talking on the RMB alone is insufficient.
+Source: https://www.nationstates.net/page=dispatch/id=1861129
+
+# The East Pacific
+
+## THE FORUM INDEX - these are the threads you're looking for...
+- Q: What are the main threads on the East Pacific forum? - A: Key threads include Citizenship Applications, Public Disclosure Forms, Bans/Ejections Records, Voting Hall, Magisterium, and Executive Government.
+
+- Q: Is access to all threads available to everyone? - A: Access may vary based on user roles.
+
+- Q: Are there specific links for each thread? - A: Yes, links are provided for each main thread.
+
+- Q: Are there any completed referenda votes public? - A: Yes, completed referenda votes are public in The Plaza.
+
+- Q: What is the purpose of the Magisterium? - A: The Magisterium is the legislative branch of the East Pacific forum.
+
+- Q: Can I access the Index of Laws & Treaties? - A: Yes, it is an index of threads.
+
+- Q: Are there any apps for court action mentioned? - A: Yes, applications for Conclave Action and Conclave to Magisterium are available.
+
+- Q: How can I find the Conclave forum? - A: The Conclave forum can be found on the Tep Forum.
+
+- Q: What are the current executive government updates? - A: The NEED TO UPDATE REGULARLY section indicates updates are required.
+
+- Q: Are there any security council standing orders? - A: Yes, Standing Orders of
+Source: https://forum.theeastpacific.com/pub/forum-index
+
+## STEP One - Getting Oriented
+- Q: What is STEP One? - A: STEP One is the initial orientation guide for new nations in the East Pacific region of NationStates. It provides an overview of the region, including its history, geography, and key features.
+
+- Q: How can I access STEP One? - A: You can access STEP One by visiting the NationStates website and scrolling down to the "Move to the East Pacific" section. Alternatively, you can find it on various Telegram groups dedicated to NationStates.
+
+- Q: What types of regions are in the East Pacific? - A: The East Pacific is home to frontier and feeder regions, which are the types of regions that accept new nations.
+
+- Q: What should I do if I receive recruitment Telegrams? - A: To disable recruitment Telegrams, go to Settings > Telegrams > Preferences > Block All under "Recruitment".
+
+- Q: How often do nations receive issues? - A: Nations receive issues once every six hours.
+
+- Q: What are card packs? - A: Card packs are collections of cards ranked by rarity that nations can retain, trade, or sell.
+
+- Q: Where can I find answers to my questions? - A: You can find answers to your questions on the regional message board or by telegramging the NationStates Delegate.
+Source: https://www.nationstates.net/page=dispatch/id=2614950
+
+## An Introduction to Urth
+## Urth FAQ
+
+**What is Urth?**
+Urth is a roleplay setting within NationStates, established in 2003, known for its extensive worldbuilding and dedicated community.
+
+**How accessible is Urth?**
+Entering and participating in Urth is simple, even considering its age. Veteran roleplayers are welcoming to newcomers.
+
+**What are Urth's core focuses?**
+Urth emphasizes war, diplomacy, intrigue, and trade, but prioritizes extensive, sustainable world-building.
+
+**What are some Urth's key features?**
+- Over 3500 articles on its dedicated wiki.
+- Focus on broad aspects like government, history, and culture.
+- Encourages diverse nation types (totalitarian, pacifist, etc.).
+- Relatively relaxed activity requirements (posts once every 30 days).
+
+**Can I have multiple nations?**
+Yes, but requires good faith participation from cartographers.
+
+**Does Urth use NationStates stats?**
+No, Urth doesn't utilize NationStates stats for participation.
+
+**Where can I find more information?**
+- Forum guide: https://forum.theeastpacific.com/t/one-stop-roleplay-rules-shop/16228
+- Discord: https://discord.gg/EpV9BGu
+- Wiki: https://tep.wiki/wiki/Main_Page
+Source: https://www.nationstates.net/page=dispatch/id=2617514
+
+## Dispatch Directory
+## East Pacific Dispatch Directory FAQ
+
+**Q: What is the East Pacific Dispatch Directory?**
+**A:** A directory linking to main government dispatches and explanations of their contents, aiding navigation between dispatches.
+
+**Q: What types of dispatches are included?**
+**A:** Government master dispatches, STEP, RMBC, EPNS, FA, REWARD programme, and government archives.
+
+**Q: What information does the Government Master Dispatch contain?**
+**A:** Information about regional government and regional rules.
+
+**Q: What is the purpose of the Government Master Dispatch?**
+**A:** To provide information about regional government and regional rules.
+
+**Q: Where can I find the Government Master Dispatch?**
+**A:** Page 2598692 in the Dispatch Directory.
+
+**Q: What is the Executive section of the directory?**
+**A:** Contains information about the Delegate and the executive branch.
+
+**Q: What information does the Magisterium section contain?**
+**A:** Information about the legislative branch.
+
+**Q: Where can I find information about the Praesidium?**
+**A:** Page 2598693 in the Dispatch Directory.
+
+**Q: What information does the Conclave section contain?**
+**A:** Information about the judiciary.
+
+**Q: What are the Community Standards and RMB Rules?**
+**A:** Rules for RMB users
+Source: https://www.nationstates.net/page=dispatch/id=2598683
+
+## Frequently Asked Questions (F.A.Q)
+Q: How do I join the World Assembly?
+A: Sign up with an email, apply via the Link button, and get a Link pop-up to connect your email.
+
+Q: What are the benefits of joining the World Assembly?
+A: Gain voting rights in the General Assembly and Security Council, access to endorsements, and increased regional influence.
+
+Q: How do I endorse the Delegate and Viziers?
+A: Through the Reward Master Dispatch, using the Endorsement Guide for quick endorsements.
+
+Q: Can I endorse all TEP nations in 20 minutes?
+A: Yes, but the process is sped up with a browser extension. See the Endorsement Guide for instructions.
+
+Q: Why do I need to endorse the Delegate and Viziers?
+A: To protect against threats, provide extra votes in the World Assembly, and hold the Delegate accountable for security.
+Source: https://www.nationstates.net/page=dispatch/id=2602319
+
+## Endorsement Rankings
+Q: What is the East Pacific region?
+A: The East Pacific region encompasses nations within the East Pacific Ocean.
+
+Q: How are endorsements calculated for these rankings?
+A: Endorsements are calculated based on the number of endorsements received and given by other nations.
+
+Q: How are rankings determined?
+A: Rankings are determined by comparing the number of endorsements received and given to each nation.
+
+Q: How often is this dispatch updated?
+A: This dispatch is automatically updated weekly.
+
+Q: What is the purpose of the dispatch?
+A: The dispatch provides a reference point on the performance of nations in The East Pacific based on endorsements.
+
+Q: How can I improve my position in these rankings?
+A: You can improve your position by endorsing as many nations as possible.
+
+Q: Where can I find more information on endorsing nations?
+A: See the guide on 'endotarting' for instructions on how to endorse nations efficiently.
+Source: https://www.nationstates.net/page=dispatch/id=2602311
+
+## Daily Census
+Q: What is the East Pacific Endorsement Census used for? - A: To monitor endorsement cap violations and help residents track their endorsement count.
+
+Q: What happens if a nation exceeds its endorsement cap? - A: They must act quickly to reduce their endorsement count.
+
+Q: What does a red outline on a nation's page indicate? - A: The nation is over its endorsement cap and requires immediate action.
+
+Q: How is the current endorsement cap displayed? - A: On the world factbook entry for the region page.
+
+Q: What is the current endorsement count for BearStackof2015? - A: 182.
+
+Q: What is the current endorsement count for Singapore3? - A: 166.
+
+Q: What is the current endorsement count for Romanoddle Republic? - A: 163.
+
+Q: What is the current endorsement count for Compton-Conway? - A: 165.
+
+Q: What is the current endorsement count for Name 0 WA Account? - A: 162.
+
+Q: What is the current endorsement count for Adolanta? - A: 158.
+
+Q: What is the current endorsement count for Evrigenis? - A: 155.
+
+Q: What is the current endorsement count for Myehn? - A: 155.
+
+Q: What is the current endors
+Source: https://www.nationstates.net/page=dispatch/id=2602294
