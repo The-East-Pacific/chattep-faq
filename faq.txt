@@ -1,6 +1,6 @@
 # ChatTEP FAQ - generated from TEP community sources
 # Areas: TEP Guides, Urth, Valsora, The East Pacific
-# Generated: 2026-12-23 09:06 UTC
+# Generated: 2026-12-24 09:08 UTC
 
 Use these FAQ entries together with their source links to answer
 community questions. If an answer is not covered here, say you do not
@@ -248,34 +248,16 @@ A: General government information, regional laws, and similar information.
 Source: https://www.nationstates.net/page=dispatch/id=2598683
 
 ## The Conclave
-Q: What is the East Pacific Conclave? - A: The regional judiciary interpreting laws, conducting trials, and hosting Delegate elections.
-Q: How are Arbiters selected? - A: Nominated by the Delegate and confirmed by the Magisterium; cannot serve as Delegate or Magister.
-Q: What can the Conclave nullify? - A: Actions contrary to the regional constitution (Concordat) or laws passed by the Magisterium.
-Q: Can the Conclave remove officials? - A: Yes, Viziers, Magisters, and government officials undergoing trial can be removed.
-Q: Where can more information be found? - A: The provided links to the Forum, NationStates dispatch, and other relevant pages.
+Q: What is the East Pacific Conclave? - A: The regional judiciary that interprets laws, conducts trials, and hosts Delegate elections.
+Q: How are Arbiters selected? - A: Nominated by the Delegate and confirmed by the Magisterium.
+Q: What can the Conclave do? - A: Nullifies actions contrary to the regional constitution and Concordat, judges Citizen actions, removes Viziers/Magisters for misconduct, suspends government officials undergoing trial.
+Q: Where can more information be found? - A: The provided link (https://forum.theeastpacific.com/c/the-conclave/29).
+Q: What is the role of the Viceroy? - A: Oversees proceedings, administers elections, manages regulations, represents the Conclave.
+Q: What can the Conclave remove? - A: Viziers/Magisters for abuse of power, inactivity, or dereliction of duty; government officials undergoing trial.
 Source: https://www.nationstates.net/page=dispatch/id=2598685
 
 ## The Executive
-**Q: What is the role of the Archon in the East Pacific Executive?**  
-A: The Archon is the head of the executive, elected for four-month terms, overseeing laws, military, foreign relations, and regional affairs. They nominate Viziers and Arbiters, confirmed by Magisterial votes.  
-
-**Q: What are the key functions of the Eastern Pacific Sovereign Army?**  
-A: Performs Raid/Defend, assists allies with Delegate transfers, and supports regional military operations.  
-
-**Q: What does the University of The East Pacific do?**  
-A: Encourages intellectual discussions, accepts academic works, and promotes regional scholarship.  
-
-**Q: What does the Chief Ministry of Foreign Affairs do?**  
-A: Represents the region abroad, manages embassies, and maintains international relations.  
-
-**Q: What does the Chief Ministry of World Assembly Affairs do?**  
-A: Discusses World Assembly legislation, represents the region in authorship, and informs on matters.  
-
-**Q: What does the Chief Ministry of Regional Affairs oversee?**  
-A: Cultural activities, events, regional dispatch infrastructure (REWARD), recruitment, and regional activities.  
-
-**Q: What is the Archon's role in executing laws?**  
-A: Executes laws passed by the Magisterium, enacts Conclave orders, and nominates Viziers
+What is the East Pacific's executive? - The executive executes laws and manages the region, headed by the Archon. - The Archon oversees all executive functions and is elected for four-month terms. - Chief Ministries handle specific areas like Foreign Affairs, World Assembly, and Regional Affairs. - The Eastern Pacific Sovereign Army assists with military operations and delegate transfers. - The University promotes academic activities and discussions. - The Archon nominates and confirms Viziers and Arbiters.
 Source: https://www.nationstates.net/page=dispatch/id=2598686
 
 ## Guide to Obtaining Relations
@@ -297,23 +279,19 @@ What is the East Pacific Government Nations Index? - A list of active nations in
 Source: https://www.nationstates.net/page=dispatch/id=2598689
 
 ## The Magisterium
-Q: What is the East Pacific's Magisterium? - A: The Magisterium is the regional legislative branch, debating and passing laws, ratifying treaties, and confirming Arbiters and Viziers.
+- Q: What is the East Pacific's Magisterium? - A: The Magisterium is the regional legislative branch debating and passing laws, ratifying treaties, and confirming nominated officials.
 
-Q: Who leads the Magisterium? - A: The Provost, currently ladonatalacton, represents the Magisterium and updates legislation.
+- Q: Who leads the Magisterium? - A: The Provost, currently ladonatalacton, represents the Magisterium and updates legislation.
 
-Q: Where can the Magisterium application thread be found? - A: https://forum.theeastpacific.com/t/magister-application-thread/16249/
+- Q: Where can I find the Magisterium application thread? - A: Available at https://forum.theeastpacific.com/t/magister-application-thread/16249/.
 
-Q: Where can the list of Magisters be found? - A: https://forum.theeastpacific.com/t/record-of-magisters/5531/
+- Q: Where can I find the list of Magisters? - A: Available at https://forum.theeastpacific.com/t/record-of-magisters/5531/.
 
-Q: Where can the record of Magisterium votes be found? - A: https://forum.theeastpacific.com/t/record-of-votes/5532/
+- Q: Where can I find Magisterium votes? - A: Available at https://forum.theeastpacific.com/t/record-of-votes/5532/.
 
-Q: Where can the Standing Orders of the Magisterium be found? - A: https://forum.theeastpacific.com/t/standing-orders-of-the-magisterium/16205/
+- Q: Where can I find the Standing Orders of the Magisterium? - A: Available at https://forum.theeastpacific.com/t/standing-orders-of-the-magisterium/16205/.
 
-Q: What is the purpose of the Dispatch Directory? - A: To provide contact information for the Dispatch.
-
-Q: Where can the East Pacific Government information be found? - A: https://www.nationstates.net/page=dispatch/id=2598692
-
-Q: What is
+- Q: What is the Dispatch Directory? - A: Available at https://www.nationstates.net/page=dispatch/id=2598683.
 Source: https://www.nationstates.net/page=dispatch/id=2598690
 
 ## The Government Master Dispatch
@@ -321,51 +299,50 @@ What is the East Pacific Government Master Dispatch? - A list of nations used by
 Source: https://www.nationstates.net/page=dispatch/id=2598692
 
 ## The Praesidium
-What is the East Pacific Praesidium? - The Praesidium is a security branch of the East Pacific government, responsible for defending against coups and invasions.
+Q: What is the East Pacific Praesidium? - A: A security branch of the East Pacific government, responsible for defending against coups and invasions.
 
-How are Viziers selected? - Nominated by the Delegate, confirmed by the Magisterium, and serve indefinitely.
+Q: Who are the Viziers? - A: Entrusted by the Delegate to maintain security, they can eject or ban nations.
 
-What powers do Regional Officers have? - The power to eject or ban nations.
+Q: How many Viziers are selected? - A: Four members are chosen from the selected Viziers.
 
-What are the Praesidium's internal rules? - "The Standing Orders of the Praesidium" manage internal functions.
+Q: What are the Praesidium's internal rules? - A: "The Standing Orders of the Praesidium" manage internal functions.
 
-Who leads the Praesidium? - The Delegate, who also represents the Praesidium and controls the police service.
+Q: Who leads the Praesidium? - A: The Delegate represents the Praesidium and controls the police service.
 
-Can the Praesidium suspend the Delegate? - Yes, under specific circumstances. If the Delegate is suspended, removed, or resigns, a Vizier assumes their role.
+Q: What happens if the Delegate is suspended? - A: The Praesidium selects a new Vizier to assume the Delegacy.
+
+Q: How are Viziers nominated? - A: Nominated by the Delegate and confirmed by the Magisterium.
+
+Q: What are the Viziers' endorsement requirements? - A: They must maintain high endorsement counts.
+
+Q: What is the Praesidium's role in police service? - A: They control the police service in the East Pacific.
 Source: https://www.nationstates.net/page=dispatch/id=2598693
 
 ## REWARD Master Dispatch
-Q: What is the East Pacific's role in the World Assembly?
-A: The East Pacific is one of the oldest and largest regions in NationStates, aiming to strengthen endorsement capacity and regional security.
+Q: What is the East Pacific?
+A: The East Pacific is a region within NationStates, one of the oldest and largest, focused on developing endorsement capacity and regional security.
 
-Q: How do I become a DElegate?
-A: Through a democratic system where individuals run campaigns and select a government to serve alongside them.
+Q: What are Delegates and Endorsements?
+A: Delegates are elected leaders of regions, chosen through campaigns. Endorsements grant nations influence in-game and contribute to regional security and World Assembly representation.
 
-Q: What are Endorsements?
-A: A crucial in-game mechanic allowing nations to gain influence by endorsing others, vital for regional success and security.
-
-Q: How do I endorse a nation?
-A: By being a WA member and clicking the 'endorse' button on another nation's page.
-
-Q: What benefits come with participation in REWARD?
-A: Access to honorary titles, badges, and regional forum privileges.
+Q: How do I participate in REWARD?
+A: Join the World Assembly (https://www.nationstates.net/page=un) and endorse the desired nations. Participation offers regional security benefits and access to exclusive titles and badges.
 Source: https://www.nationstates.net/page=dispatch/id=2598697
 
 ## REWARD - Hussars
-**Q: Who is the Hussars of The East?**  
-A: Individuals in The East Pacific who joined the World Assembly, endorsed a Delegate and Viziers, and defend the region.
+## ChatTEP FAQs
 
-**Q: Why should I become a Hussar?**  
-A: Easy to join the World Assembly, grants benefits like the Hussar badge, Discord role, and raffle entries.
+**Hussars of The East**
 
-**Q: How do I become a Hussar?**  
-A: Join the World Assembly, endorse nations, and complete the endorsement process.
+* **What are Hussars?** Individuals in The East Pacific who joined the World Assembly and endorsed our Delegate and Viziers, contributing to regional security. (Source: Page title)
+* **Why become a Hussar?** Easy to join the World Assembly, endorse nations, and gain benefits like the Hussar badge and access to giveaways. (Source: Page title)
+* **How to become a Hussar?** Join the World Assembly, endorse 2-5 nations (depending on the nations' endorsement cap), and wait for endorsements to appear on the list. (Source: Page title)
 
-**Q: What are Winged Hussars?**  
-A: Individuals who endorsed the Delegate and Viziers and received 75%+ endorsements, with additional upgrades and benefits.
+**Winged Hussars**
 
-**Q: Why become a Winged Hussar?**  
-A: Access to higher Discord ranks, shinier badges, and increased raffle entries.
+* **What are Winged Hussars?** Individuals who endorsed the Delegate and Viziers and received at least 75% of the endorsement cap. They represent a higher level of commitment to The East Pacific's strength and security. (Source: Page title)
+* **Why become a Winged Hussar?** Access to higher Discord ranks, shinier badges, automatic entry into giveaways, and increased likelihood of winning regional awards. (Source: Page title)
+* **How to become a Winged Hussar?** Follow the same process as becoming a Hussar, but with a higher endorsement cap requirement. (Source: Page title)
 Source: https://www.nationstates.net/page=dispatch/id=2598698
 
 ## REWARD - About
@@ -524,35 +501,8 @@ A:
 Source: https://www.nationstates.net/page=dispatch/id=2602293
 
 ## Daily Census
-Q: What is the East Pacific Endorsement Census used for?
-A: It monitors endorsement cap violations and helps residents track their endorsement count and regional comparisons.
-
-Q: What happens if a nation exceeds the endorsement cap?
-A: They must act quickly to reduce their endorsement count to meet or fall below the cap.
-
-Q: How can residents report issues with endorsements?
-A: Contact the Delegate or Archon.
-
-Q: What does a red outline indicate on the region page?
-A: The nation is over the endorsement cap and needs immediate action.
-
-Q: What is the current endorsement cap for a nation outlined in red?
-A: The nation is required to act as soon as possible to place it on or below the cap.
-
-Q: How is the endorsement cap displayed?
-A: On the world factbook entry on the region page.
-
-Q: What is the significance of a nation's endorsement count?
-A: It reflects the number of endorsements a nation has received and its standing relative to others.
-
-Q: What factors influence a nation's endorsement count?
-A: Regional comparisons and actions taken to meet or exceed the endorsement cap.
-
-Q: How can residents keep track of their endorsement count?
-A: Through the Endorsement Census, which is updated daily and automated.
-
-Q: What is the Dispatch for the Reward Directory?
-A: Master Dispatch (https://www.nation
+Q: What is the East Pacific Endorsement Census?
+A: A tool for the EPPS to monitor endorsement cap violations and track endorsement counts for residents of The East Pacific. It is updated daily and can be used to identify nations over the endorsement cap and those below it.
 Source: https://www.nationstates.net/page=dispatch/id=2602294
 
 ## Endorsement Rankings
@@ -610,21 +560,26 @@ Source: https://www.nationstates.net/page=dispatch/id=2602318
 Source: https://www.nationstates.net/page=dispatch/id=2602319
 
 ## STEP One - Getting Oriented
-- Q: What is STEP One - Getting Oriented? - A: STEP One is the first guide in NationStates, designed to help new nations get started. It covers the basics, including region types, recruitment, and issues.
+Q: What is STEP One in the East Pacific?
+A: STEP One is the initial step for new nations in the East Pacific, offering access to tech roleplays and an accessible legislature/executive.
 
-- Q: Where can I find STEP One? - A: STEP One is available in dispatches, specifically under the guide titled "STEP One: Getting Oriented".
+Q: How do I get to STEP One?
+A: Read the STEP guide, or navigate to "Move to the East Pacific" if not already there.
 
-- Q: How often do nations receive issues? - A: Nations receive issues once every six hours.
+Q: What types of regions are STEP One and STEP Two?
+A: STEP One is a frontier or feeder region accepting new nations. STEP Two is not explicitly defined in this guide.
 
-- Q: What types of issues are available? - A: Issues can spawn card packs containing cards ranked by rarity, which can be retained, traded, or sold.
+Q: What should I expect from STEP One?
+A: Expect recruitment Telegrams and access to basic game mechanics.
 
-- Q: Where can I find recruitment Telegrams? - A: Recruitment Telegrams can be spammy and annoying. To disable them, go to Settings > Telegrams > Preferences > Block All under "Recruitment".
+Q: How often do nations receive issues?
+A: Nations receive issues every six hours.
 
-- Q: How often do nations receive dispatches? - A: Nations receive dispatches every 20 years, providing an overview of the game and its regions.
+Q: What happens with issues receiving cards?
+A: Card packs spawn, containing cards ranked by rarity that can be retained, traded, or sold.
 
-- Q: What are the main features of the East Pacific? - A: The East Pacific is one of five feeder regions, offering tech roleplays, an accessible legislature and executive, and opportunities for new nations to join.
-
-- Q: Where can I find more information or ask questions? - A: For questions, reach out
+Q: Where can I find help with questions?
+A: Government members and the regional message board/delegate are available for assistance.
 Source: https://www.nationstates.net/page=dispatch/id=2614950
 
 ## An Introduction to Urth
