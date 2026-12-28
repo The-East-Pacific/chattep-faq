@@ -1,6 +1,6 @@
 # ChatTEP FAQ - generated from TEP community sources
 # Areas: TEP Guides, Urth, Valsora, The East Pacific
-# Generated: 2026-12-27 09:06 UTC
+# Generated: 2026-12-28 05:07 UTC
 
 Use these FAQ entries together with their source links to answer
 community questions. If an answer is not covered here, say you do not
@@ -30,6 +30,18 @@ Source: https://forum.theeastpacific.com/t/urth-docs-index/18660
 Q: What is Valsora Docs Index? — A: A documentation index for Valsora.
 Source: https://forum.theeastpacific.com/t/valsora-docs-index/18661
 
+## Urth Atlas
+Q: What is the Urth Atlas?
+A: The Urth Atlas is an interactive, real-world style map of Urth, allowing users to add markers and link them to Urth TEPwiki articles.
+
+Q: Where can I find more information about the Urth Atlas?
+A: Details and links to the Urth Atlas can be found at https://atlas.urthmaps.com.
+Source: https://forum.theeastpacific.com/t/urth-atlas/20324
+
+## What is STEP?
+Q: What is STEP? - A: STEP (Support The East Pacific) is a seven-step guide for new NationStates and The East Pacific users, also useful for existing users. It's available at https://www.nationstates.net/page=dispatch/id=2614950.
+Source: https://forum.theeastpacific.com/t/what-is-step/20323
+
 ## TEP Government Docs Index
 - Citizenship Application Thread: Focuses on key links, not just records of votes.
 - Public Disclosure Forms: Access limited by roles.
@@ -46,11 +58,11 @@ Source: https://forum.theeastpacific.com/t/valsora-docs-index/18661
 - Memorandum of the Viziers: Resolutions and proscribed entities.
 Source: https://forum.theeastpacific.com/t/tep-government-docs-index/18659
 
-## Urth Cartography Hub
+## Urth Maps, cartography hub
 - Q: What is Urth Cartography Hub? — A: A website for cartography resources and tools.
 - Q: Is Urth Cartography Hub free? — A: Yes, it offers free resources.
 - Q: What types of cartography tools are available? — A: Includes mapping software, GIS tools, and educational materials.
-Source: https://forum.theeastpacific.com/t/urth-cartography-hub/19830
+Source: https://forum.theeastpacific.com/t/urth-maps-cartography-hub/19830
 
 ## UrthWiki
 - Q: What is TepWiki? — A: TepWiki is a wiki focused on the East Pacific region.
@@ -345,25 +357,17 @@ Q: What is the Dispatch Directory? - A: NationStates website directory.
 Source: https://www.nationstates.net/page=dispatch/id=2598693
 
 ## REWARD Master Dispatch
-## REWARD Master Dispatch FAQ
+Q: What is the East Pacific?
+A: The East Pacific is a region within NationStates, one of the oldest and largest, focused on developing endorsement capacity and regional security.
 
-**Q: What is REWARD?**
-A: REWARD is The East Pacific's World Assembly Development Program, focused on enhancing regional security and endorsement capacity.
+Q: What are Delegates?
+A: Delegates are elected leaders of a region, chosen through a democratic process where campaigns and governments are established.
 
-**Q: What are Delegates?**
-A: Delegates are elected leaders from each region within REWARD. The East Pacific selects them through a democratic process.
+Q: What are Endorsements?
+A: Endorsements are in-game mechanics allowing nations to gain influence by supporting others, vital for regional success and security.
 
-**Q: What are Endorsements?**
-A: Endorsements grant nations influence in the World Assembly and regional security. They are vital for a region's success and a Delegate's position.
-
-**Q: How do I participate in REWARD?**
-A: Join the World Assembly (https://www.nationstates.net/page=un) and endorse the nations you wish to support.
-
-**Q: What's the benefit of endorsing a nation?**
-A: Endorsements strengthen The East Pacific's position in the World Assembly and contribute to regional security. They also grant access to honorary titles and badges.
-
-**Q: How do I endorse a nation?**
-A: Simply be a member of the WA, scroll down to the bottom of another nation's page, click the endorse button, and follow the prompts.
+Q: How do I participate in REWARD?
+A: Join the World Assembly via the provided link and endorse nations to strengthen regional influence and security.
 Source: https://www.nationstates.net/page=dispatch/id=2598697
 
 ## REWARD - Hussars
@@ -611,23 +615,13 @@ Source: https://www.nationstates.net/page=dispatch/id=2602318
 Source: https://www.nationstates.net/page=dispatch/id=2602319
 
 ## STEP One - Getting Oriented
-Q: What is STEP One - Getting Oriented?
-A: STEP One introduces new nations to the East Pacific region, offering tech roleplays, legislature, and executive access. It's one of the oldest regions with 20 years of experience.
+- Q: What is STEP One in the East Pacific? - A: STEP One is the initial step for new nations in the East Pacific, offering access to tech roleplays and legislative/executive access.
 
-Q: How do I access STEP One?
-A: Read the STEP dispatches, which provide summaries and detailed insights. For newcomers, read each dispatch sequentially, but independent of others.
+- Q: How do I get to STEP One? - A: Founded in a frontier or feeder region, you'll see a recruitment Telegram. Disable them in Settings > Telegrams > Preferences > Block All under "Recruitment".
 
-Q: What are the benefits of joining the East Pacific?
-A: Access to tech roleplays, accessible legislature and executive, and a region with 20 years of game experience.
+- Q: What happens every six hours for nations? - A: Nations receive issues containing card packs ranked by rarity, which can be retained, traded, or sold.
 
-Q: What should I do if I receive spammy recruitment Telegrams?
-A: Disable recruitment by going to Settings > Telegrams > Preferences > Block All under "Recruitment".
-
-Q: How often do nations receive issues?
-A: Nations receive issues every six hours, with some spawning card packs.
-
-Q: Can I trade or sell cards from card packs?
-A: Yes, cards from card packs can be retained, traded, or sold.
+- Q: Where can I find government members for questions? - A: You can ask on the regional message board or telegram the Delegate, who will be happy to answer your questions.
 Source: https://www.nationstates.net/page=dispatch/id=2614950
 
 ## An Introduction to Urth
